@@ -1,0 +1,1 @@
+This is the official wiki of the Lucas’ Awesome Realm server.
