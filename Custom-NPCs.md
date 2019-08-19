@@ -9,6 +9,7 @@ The Nighthawk Imperium is a military group founded around the time of the Disast
 **Nighthawk Divisions**
 
  Marines
+
 Marines is the combat and assault unit of the Nighthawk Imperium. They carry an Advanced Rifle, which fires a three-round burst. Drops include an advanced rifle, ammo, and their armor.
 
  Reconnaissance
@@ -25,4 +26,14 @@ The IPC is the most feared division of the Nighthawk Imperium. They serve as the
 
 ### The Red Cell
 The Red Cell is a band of warriors who aim to dethrone the Nighthawk Imperium and take over the wasteland. Red Cell members follow the Red Cell Code of Conduct, making the aggressive towards all opponents and innocents alike.
+
+**Red Cell Divisions**
+
+Troopers
+
+Red Cell troopers are the main fighting force of the Red Cell. They carry a laser rifle, and engage all targets. Drops include their armor, their laser armor, and ammo.
+
+Special Forces
+
+Special Forces members are an elite fighting force, made in reaction to the Imperial Peacekeeping Corps. Care is advised when engaging Special Forces, as they are capable of fighting many enemies at once. They carry a boosted laser rifle, which is more effective in their hands. They drop a laser rifle and ammo upon death.
 
