@@ -22,7 +22,7 @@ Wolfpack is the heavy weapons unit of the Nighthawk Imperium. They carry a Minig
  
  Imperial Peacekeeping Corps
 
-The IPC is the most feared division of the Nighthawk Imperium. They serve as the Imperium’s light in the dark, crushing riots and rebellions with ease. All other information is [REDACTED], but it is known that they carry an advanced SMG. This two-round burst SMG is less effective outside of IPC hands. They only drop their weapon, as their armor is designed to disintegrate on the rare occasion it’s owner is slain. 
+The IPC is the most feared division of the Nighthawk Imperium. They serve as the Imperium’s light in the dark, crushing riots and rebellions with ease. All other information is [REDACTED], but it is known that they carry an advanced SMG. This  SMG is less effective outside of IPC hands. They only drop their weapon, as their armor is designed to disintegrate on the rare occasion it’s owner is slain. 
 
 ### The Red Cell
 The Red Cell is a band of warriors who aim to dethrone the Nighthawk Imperium and take over the wasteland. Red Cell members follow the Red Cell Code of Conduct, making the aggressive towards all opponents and innocents alike.
