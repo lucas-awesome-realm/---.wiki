@@ -1,1 +1,1 @@
-This is the official wiki of the Lucas’ Awesome Realm server.
+This is the official wiki of the Lucas’ Awesome Realm server. Information is true as of ***{RELEASE DATE}***. Please open an issue if any information displayed is incorrect.
