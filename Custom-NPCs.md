@@ -6,7 +6,7 @@ I added three factions to the server. Made using Custom NPCs, they spawn through
 ### The Nighthawk Imperium
 The Nighthawk Imperium is a military group founded around the time of the Disaster. They uphold the Trooper Manifesto, which makes them loyal to the Viceroy. Nighthawks only attack hostile factions.
 
-**Nighthawk Divisions**
+**Nighthawk Units** (R.I.P)
 
  Marines
 
