@@ -1,6 +1,6 @@
 # Custom NPCs
 
-I added three factions to the server. Made using Custom NPCs, they spawn throughout the world. Proper interaction is necessary, as most of them are seeking domination over the barren landscape.
+I added three factions to the server. Made using Custom NPCs, they spawn throughout the world. Proper interaction is necessary, as they seek domination over the barren landscape.
 
 ## Factions
 ### The Nighthawk Imperium
